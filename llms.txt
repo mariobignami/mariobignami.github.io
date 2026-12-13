@@ -1,0 +1,29 @@
+# Família Bambu
+
+> Ferramentas online grátis em português, inglês e espanhol, feitas para rodar no navegador, sem cadastro. A maioria processa tudo no aparelho do visitante; FipeFácil e BambuMoeda fazem consulta online de dados atuais.
+
+> Free online tools in Portuguese, English and Spanish, running in the browser with no sign-up. Most process everything on the visitor's device; FipeFácil and BambuMoeda fetch live data online.
+
+## Sites
+
+- [Portal Bambu](https://mariobignami.github.io/): Portal Bambu: ferramentas online grátis em português, inglês e espanhol. PDF, vídeo, áudio, foto, QR code, currículo, calculadoras, texto, moedas e Tabela FIPE, sem cadastro.
+- [BambuPDF](https://mariobignami.github.io/bambupdf/): BambuPDF: converter Word para PDF grátis online, PDF para Word, juntar, dividir, comprimir e assinar PDF direto no navegador, sem cadastro e sem enviar arquivos.
+- [BambuVídeo](https://mariobignami.github.io/bambu-video/): BambuVídeo: comprimir vídeo online grátis, converter MP4, cortar vídeo, extrair áudio e fazer GIF direto no navegador, sem cadastro.
+- [BambuÁudio](https://mariobignami.github.io/bambu-audio/): BambuÁudio: converter MP3 online grátis, cortar e juntar áudio, gravar pelo microfone e extrair áudio de vídeo direto no navegador, sem cadastro.
+- [BambuFoto](https://mariobignami.github.io/bambu-foto/): BambuFoto: remover fundo de imagem grátis, comprimir e redimensionar foto, converter formatos e fazer foto 3x4 direto no navegador, sem cadastro.
+- [BambuQR](https://mariobignami.github.io/bambu-qr/): BambuQR: gerador de QR code grátis para Pix, Wi-Fi, WhatsApp, contato e link, com leitor de QR code, direto no navegador e sem cadastro.
+- [BambuCurrículo](https://mariobignami.github.io/bambu-curriculo/): BambuCurrículo: criar currículo online grátis e baixar em PDF, com modelos compatíveis com ATS, nota do currículo e carta de apresentação, sem cadastro.
+- [BambuCalc](https://mariobignami.github.io/bambu-calc/): BambuCalc: calculadora de salário líquido, rescisão trabalhista, férias, décimo terceiro, financiamento e juros compostos, grátis e sem cadastro.
+- [BambuDev](https://mariobignami.github.io/bambu-dev/): BambuDev: formatador JSON online, decodificador JWT, calculadora de subnet, gerador de senha, Base64, hash e cron, grátis no navegador.
+- [BambuNegócio](https://mariobignami.github.io/bambu-negocio/): BambuNegócio: gerador de orçamento grátis, recibo online com valor por extenso, precificação, ordem de serviço e placa Pix para imprimir, sem cadastro.
+- [BambuTexto](https://mariobignami.github.io/bambu-texto/): BambuTexto: contador de palavras e caracteres online, maiúsculas e minúsculas, limpar, ordenar e comparar textos, grátis e sem cadastro.
+- [BambuMoeda](https://mariobignami.github.io/bambu-moeda/): BambuMoeda: conversor dólar real hoje, cotação do Bitcoin, euro e Solana ao vivo, com gráfico de histórico e calculadora de cartão, grátis.
+- [BambuFesta](https://mariobignami.github.io/bambu-festa/): Calculadora de churrasco e de festa, convite digital, contagem regressiva e amigo secreto.
+- [BambuSaúde](https://mariobignami.github.io/bambu-saude/): IMC, calorias e macros, água por dia, ciclo do sono e frequência cardíaca alvo.
+- [BambuMeme](https://mariobignami.github.io/bambu-meme/): Gerador de memes e figurinhas de WhatsApp grátis no navegador.
+- [FipeFácil](https://mariobignami.github.io/fipefacil/): FipeFácil: Tabela FIPE pela placa grátis, consulte o valor do carro, moto ou caminhão pela placa ou por marca e modelo, com histórico de preços.
+
+## Contato e índice
+
+- Portal: https://mariobignami.github.io/
+- Sitemap: https://mariobignami.github.io/sitemap.xml

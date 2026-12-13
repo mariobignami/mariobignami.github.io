@@ -49,4 +49,4 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
-Sitemap: https://mariobignami.github.io/sitemap.xml
+Sitemap: https://portalbambu.com.br/sitemap.xml

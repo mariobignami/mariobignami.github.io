@@ -6,24 +6,27 @@
 
 ## Sites
 
-- [Portal Bambu](https://mariobignami.github.io/): Portal Bambu: ferramentas online grátis em português, inglês e espanhol. PDF, vídeo, áudio, foto, QR code, currículo, calculadoras, texto, moedas e Tabela FIPE, sem cadastro.
-- [BambuPDF](https://mariobignami.github.io/bambupdf/): BambuPDF: converter Word para PDF grátis online, PDF para Word, juntar, dividir, comprimir e assinar PDF direto no navegador, sem cadastro e sem enviar arquivos.
-- [BambuVídeo](https://mariobignami.github.io/bambu-video/): BambuVídeo: comprimir vídeo online grátis, converter MP4, cortar vídeo, extrair áudio e fazer GIF direto no navegador, sem cadastro.
-- [BambuÁudio](https://mariobignami.github.io/bambu-audio/): BambuÁudio: converter MP3 online grátis, cortar e juntar áudio, gravar pelo microfone e extrair áudio de vídeo direto no navegador, sem cadastro.
-- [BambuFoto](https://mariobignami.github.io/bambu-foto/): BambuFoto: remover fundo de imagem grátis, comprimir e redimensionar foto, converter formatos e fazer foto 3x4 direto no navegador, sem cadastro.
-- [BambuQR](https://mariobignami.github.io/bambu-qr/): BambuQR: gerador de QR code grátis para Pix, Wi-Fi, WhatsApp, contato e link, com leitor de QR code, direto no navegador e sem cadastro.
-- [BambuCurrículo](https://mariobignami.github.io/bambu-curriculo/): BambuCurrículo: criar currículo online grátis e baixar em PDF, com modelos compatíveis com ATS, nota do currículo e carta de apresentação, sem cadastro.
-- [BambuCalc](https://mariobignami.github.io/bambu-calc/): BambuCalc: calculadora de salário líquido, rescisão trabalhista, férias, décimo terceiro, financiamento e juros compostos, grátis e sem cadastro.
-- [BambuDev](https://mariobignami.github.io/bambu-dev/): BambuDev: formatador JSON online, decodificador JWT, calculadora de subnet, gerador de senha, Base64, hash e cron, grátis no navegador.
-- [BambuNegócio](https://mariobignami.github.io/bambu-negocio/): BambuNegócio: gerador de orçamento grátis, recibo online com valor por extenso, precificação, ordem de serviço e placa Pix para imprimir, sem cadastro.
-- [BambuTexto](https://mariobignami.github.io/bambu-texto/): BambuTexto: contador de palavras e caracteres online, maiúsculas e minúsculas, limpar, ordenar e comparar textos, grátis e sem cadastro.
-- [BambuMoeda](https://mariobignami.github.io/bambu-moeda/): BambuMoeda: conversor dólar real hoje, cotação do Bitcoin, euro e Solana ao vivo, com gráfico de histórico e calculadora de cartão, grátis.
-- [BambuFesta](https://mariobignami.github.io/bambu-festa/): Calculadora de churrasco e de festa, convite digital, contagem regressiva e amigo secreto.
-- [BambuSaúde](https://mariobignami.github.io/bambu-saude/): IMC, calorias e macros, água por dia, ciclo do sono e frequência cardíaca alvo.
-- [BambuMeme](https://mariobignami.github.io/bambu-meme/): Gerador de memes e figurinhas de WhatsApp grátis no navegador.
-- [FipeFácil](https://mariobignami.github.io/fipefacil/): FipeFácil: Tabela FIPE pela placa grátis, consulte o valor do carro, moto ou caminhão pela placa ou por marca e modelo, com histórico de preços.
+- [Portal Bambu](https://portalbambu.com.br/): Portal Bambu: ferramentas online grátis em português, inglês e espanhol. PDF, vídeo, áudio, foto, QR code, currículo, calculadoras, texto, moedas e Tabela FIPE, sem cadastro.
+- [BambuPDF](https://pdf.portalbambu.com.br/): BambuPDF: converter Word para PDF grátis online, PDF para Word, juntar, dividir, comprimir e assinar PDF direto no navegador, sem cadastro e sem enviar arquivos.
+- [BambuVídeo](https://video.portalbambu.com.br/): BambuVídeo: comprimir vídeo online grátis, converter MP4, cortar vídeo, extrair áudio e fazer GIF direto no navegador, sem cadastro.
+- [BambuÁudio](https://audio.portalbambu.com.br/): BambuÁudio: converter MP3 online grátis, cortar e juntar áudio, gravar pelo microfone e extrair áudio de vídeo direto no navegador, sem cadastro.
+- [BambuFoto](https://foto.portalbambu.com.br/): BambuFoto: remover fundo de imagem grátis, comprimir e redimensionar foto, converter formatos e fazer foto 3x4 direto no navegador, sem cadastro.
+- [BambuQR](https://qr.portalbambu.com.br/): BambuQR: gerador de QR code grátis para Pix, Wi-Fi, WhatsApp, contato e link, com leitor de QR code, direto no navegador e sem cadastro.
+- [BambuCurrículo](https://curriculo.portalbambu.com.br/): BambuCurrículo: criar currículo online grátis e baixar em PDF, com modelos compatíveis com ATS, nota do currículo e carta de apresentação, sem cadastro.
+- [BambuCalc](https://calc.portalbambu.com.br/): BambuCalc: calculadora de salário líquido, rescisão trabalhista, férias, décimo terceiro, financiamento e juros compostos, grátis e sem cadastro.
+- [BambuDev](https://dev.portalbambu.com.br/): BambuDev: formatador JSON online, decodificador JWT, calculadora de subnet, gerador de senha, Base64, hash e cron, grátis no navegador.
+- [BambuNegócio](https://negocio.portalbambu.com.br/): BambuNegócio: gerador de orçamento grátis, recibo online com valor por extenso, precificação, ordem de serviço e placa Pix para imprimir, sem cadastro.
+- [BambuTexto](https://texto.portalbambu.com.br/): BambuTexto: contador de palavras e caracteres online, maiúsculas e minúsculas, limpar, ordenar e comparar textos, grátis e sem cadastro.
+- [BambuMoeda](https://moeda.portalbambu.com.br/): BambuMoeda: conversor dólar real hoje, cotação do Bitcoin, euro e Solana ao vivo, com gráfico de histórico e calculadora de cartão, grátis.
+- [BambuFesta](https://festa.portalbambu.com.br/): Calculadora de churrasco e de festa, convite digital, contagem regressiva e amigo secreto.
+- [BambuSaúde](https://saude.portalbambu.com.br/): IMC, calorias e macros, água por dia, ciclo do sono e frequência cardíaca alvo.
+- [BambuMeme](https://meme.portalbambu.com.br/): Gerador de memes e figurinhas de WhatsApp grátis no navegador.
+- [BambuEstudo](https://estudo.portalbambu.com.br/): Pomodoro, flashcards, tabuada, simulador ENEM e plano de estudos grátis.
+- [BambuCasa](https://casa.portalbambu.com.br/): Calculadoras de tinta, piso, concreto, tijolo e energia para obra e casa.
+- [BambuReceita](https://receita.portalbambu.com.br/): Medidas de cozinha, escalador de receita, lista de compras e timers.
+- [FipeFácil](https://fipe.portalbambu.com.br/): FipeFácil: Tabela FIPE pela placa grátis, consulte o valor do carro, moto ou caminhão pela placa ou por marca e modelo, com histórico de preços.
 
 ## Contato e índice
 
-- Portal: https://mariobignami.github.io/
-- Sitemap: https://mariobignami.github.io/sitemap.xml
+- Portal: https://portalbambu.com.br/
+- Sitemap: https://portalbambu.com.br/sitemap.xml

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mariobignami.github.io/sitemap.xml

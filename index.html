@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <title>Bambu — Ferramentas gratuitas no navegador</title>
-<meta name="description" content="Família Bambu: ferramentas gratuitas que rodam no navegador, sem login e sem marca d'água. PDF, vídeo, foto, QR Code, currículo, calculadoras, dev, negócio e tabela FIPE." />
+<meta name="description" content="Família Bambu: ferramentas gratuitas que rodam no navegador, sem login e sem marca d'água. PDF, vídeo, foto, áudio, texto, QR Code, currículo, calculadoras, moedas, dev, negócio e tabela FIPE." />
 <meta name="google-adsense-account" content="ca-pub-5726177251340565">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5726177251340565" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3XKNFJ2JWL"></script>
@@ -64,7 +64,8 @@ section{padding:34px 0}
 .sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:20px}
 .sec-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800}
 .sec-head p{color:var(--muted);margin:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:16px}
+.card{min-width:0}.card h3,.card p{overflow-wrap:break-word}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:10px;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
 .card:hover{transform:translateY(-3px);border-color:var(--c);box-shadow:var(--shadow)}
 .card .ic{width:52px;height:52px;border-radius:15px;background:color-mix(in srgb,var(--c) 15%,transparent);color:var(--c);display:grid;place-items:center}
@@ -150,11 +151,11 @@ footer{border-top:1px solid var(--line);margin-top:26px;padding:30px 0 44px}
     </svg>
     <div class="wrap">
       <h1 data-i18n-html="heroTitle">Ferramentas gratuitas que rodam <span class="hl">no seu navegador</span></h1>
-      <p class="lead" data-i18n="heroLead">A família Bambu reúne utilitários para o dia a dia: converter PDF, editar vídeo e foto, gerar QR Code, montar currículo, calcular, programar, tocar o seu negócio e consultar a tabela FIPE. Sem login, sem marca d'água e sem enviar seus arquivos para servidor nenhum.</p>
+      <p class="lead" data-i18n="heroLead">A família Bambu reúne utilitários para o dia a dia: converter PDF, editar vídeo, foto e áudio, tratar textos, gerar QR Code, montar currículo, calcular, acompanhar moedas, programar, tocar o seu negócio e consultar a tabela FIPE. Sem login, sem marca d'água e sem enviar seus arquivos para servidor nenhum.</p>
       <div class="badges" id="badges"></div>
       <div class="search">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="search" type="search" autocomplete="off" data-i18n-ph="searchPh" placeholder="Buscar ferramenta… ex.: PDF, QR, salário, vídeo" aria-label="Buscar ferramenta">
+        <input id="search" type="search" autocomplete="off" data-i18n-ph="searchPh" placeholder="Buscar ferramenta… ex.: PDF, QR, salário, áudio, dólar" aria-label="Buscar ferramenta">
       </div>
     </div>
   </div>
@@ -162,10 +163,10 @@ footer{border-top:1px solid var(--line);margin-top:26px;padding:30px 0 44px}
   <section id="ferramentas" class="wrap" aria-labelledby="toolsTitle">
     <div class="sec-head">
       <h2 id="toolsTitle" data-i18n="toolsTitle">As ferramentas</h2>
-      <p data-i18n="toolsSub">Nove sites, um só lugar. Toque em um cartão para abrir.</p>
+      <p data-i18n="toolsSub">Doze sites, um só lugar. Toque em um cartão para abrir.</p>
     </div>
     <div class="grid" id="grid"></div>
-    <p class="empty" id="empty" data-i18n="empty">Nenhuma ferramenta encontrada para essa busca. Tente “PDF”, “foto”, “QR” ou “salário”.</p>
+    <p class="empty" id="empty" data-i18n="empty">Nenhuma ferramenta encontrada para essa busca. Tente “PDF”, “foto”, “áudio”, “dólar” ou “salário”.</p>
   </section>
 
   <div class="wrap"><div class="ad-slot" aria-label="Publicidade"><span data-i18n="adLabel">Publicidade</span></div></div>
@@ -215,6 +216,9 @@ var ICONS = {
   calc:'<rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 12h.01M12 12h.01M15 12h.01M9 15.5h.01M12 15.5h.01M15 15.5h.01"/>',
   dev:'<path d="m8 7-5 5 5 5M16 7l5 5-5 5"/>',
   negocio:'<path d="M4 9l1.5-5h13L20 9M4 9v11h16V9M4 9h16M9.5 20v-6h5v6"/>',
+  audio:'<path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10v4"/>',
+  texto:'<path d="M5 19 12 5l7 14M7.8 14h8.4"/>',
+  moeda:'<circle cx="12" cy="12" r="8.5"/><path d="M12 6.5v11M15 8.8c-.6-1-1.7-1.5-3-1.5-1.8 0-3 1-3 2.3 0 3.2 6.2 1.7 6.2 4.5 0 1.4-1.3 2.4-3.2 2.4-1.4 0-2.6-.6-3.2-1.7"/>',
   placa:'<rect x="2.5" y="6.5" width="19" height="11" rx="2"/><path d="M2.5 10h19"/><path d="M5.8 14.2h2.4M10.2 14.2h1.6M13.8 14.2h2.4"/>',
   check:'<path d="m5 12.5 4.5 4.5L19 7.5"/>',
   lock:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
@@ -260,7 +264,19 @@ var SITES = [
   {id:'fipefacil', name:'FipeFácil', url:'https://mariobignami.github.io/fipefacil/', color:'#059669', icon:'placa',
    desc:{pt:'Tabela FIPE pela placa e por modelo, grátis, com histórico de preços.',en:'FIPE vehicle prices by license plate or model, free, with price history.',es:'Precios FIPE por matrícula o modelo, gratis, con historial de precios.'},
    tags:{pt:['FIPE','placa','carro','histórico'],en:['FIPE','license plate','car','history'],es:['FIPE','matrícula','auto','historial']},
-   kw:'fipefacil fipe placa carro veiculo moto tabela preco valor ipva plate car vehicle matricula auto coche precio'}
+   kw:'fipefacil fipe placa carro veiculo moto tabela preco valor ipva plate car vehicle matricula auto coche precio'},
+  {id:'audio', name:'BambuÁudio', url:'https://mariobignami.github.io/bambu-audio/', color:'#4f46e5', icon:'audio',
+   desc:{pt:'Converta, corte, junte e grave áudio grátis, direto no navegador.',en:'Convert, trim, merge and record audio for free, right in your browser.',es:'Convierte, corta, une y graba audio gratis, directo en tu navegador.'},
+   tags:{pt:['MP3','cortar','juntar','gravar'],en:['MP3','trim','merge','record'],es:['MP3','cortar','unir','grabar']},
+   kw:'audio mp3 wav m4a ogg converter cortar juntar unir gravar microfone velocidade tom vocal musica som sound record trim merge convertir grabar'},
+  {id:'texto', name:'BambuTexto', url:'https://mariobignami.github.io/bambu-texto/', color:'#155e75', icon:'texto',
+   desc:{pt:'Contador de palavras, maiúsculas, limpeza e comparação de textos.',en:'Word counter, case conversion, text cleanup and comparison.',es:'Contador de palabras, mayúsculas, limpieza y comparación de textos.'},
+   tags:{pt:['palavras','maiúsculas','limpar','comparar'],en:['words','case','clean up','compare'],es:['palabras','mayúsculas','limpiar','comparar']},
+   kw:'texto contador palavras caracteres maiusculas minusculas limpar duplicadas ordenar linhas comparar lorem ipsum acentos text word counter case sort compare'},
+  {id:'moeda', name:'BambuMoeda', url:'https://mariobignami.github.io/bambu-moeda/', color:'#92600a', icon:'moeda',
+   desc:{pt:'Dólar, euro, bitcoin e solana ao vivo, com conversor de moedas.',en:'Live dollar, euro, bitcoin and solana prices, with a currency converter.',es:'Dólar, euro, bitcoin y solana en vivo, con conversor de monedas.'},
+   tags:{pt:['dólar','euro','bitcoin','solana'],en:['dollar','euro','bitcoin','solana'],es:['dólar','euro','bitcoin','solana']},
+   kw:'moeda dolar euro bitcoin solana cotacao conversor cambio cripto btc sol real preco currency converter exchange crypto precio'}
 ];
 
 var T = {
@@ -268,11 +284,11 @@ pt:{
   title:'Bambu — Ferramentas gratuitas no navegador', tagline:'ferramentas gratuitas',
   navTools:'Ferramentas', navHow:'Como funciona', navFaq:'Perguntas frequentes',
   heroTitle:'Ferramentas gratuitas que rodam <span class="hl">no seu navegador</span>',
-  heroLead:'A família Bambu reúne utilitários para o dia a dia: converter PDF, editar vídeo e foto, gerar QR Code, montar currículo, calcular, programar e tocar o seu negócio. Sem login, sem marca d\u2019água e sem enviar seus arquivos para servidor nenhum.',
+  heroLead:'A família Bambu reúne utilitários para o dia a dia: converter PDF, editar vídeo, foto e áudio, tratar textos, gerar QR Code, montar currículo, calcular, acompanhar moedas, programar, tocar o seu negócio e consultar a tabela FIPE. Sem login, sem marca d\u2019água e sem enviar seus arquivos para servidor nenhum.',
   badges:['100% grátis','Sem login','Arquivos ficam no aparelho','Sem marca d\u2019água'],
-  searchPh:'Buscar ferramenta… ex.: PDF, QR, salário, vídeo',
-  toolsTitle:'As ferramentas', toolsSub:'Nove sites, um só lugar. Toque em um cartão para abrir.',
-  empty:'Nenhuma ferramenta encontrada para essa busca. Tente “PDF”, “foto”, “QR” ou “salário”.',
+  searchPh:'Buscar ferramenta… ex.: PDF, QR, salário, áudio, dólar',
+  toolsTitle:'As ferramentas', toolsSub:'Doze sites, um só lugar. Toque em um cartão para abrir.',
+  empty:'Nenhuma ferramenta encontrada para essa busca. Tente “PDF”, “foto”, “áudio”, “dólar” ou “salário”.',
   open:'Abrir', adLabel:'Publicidade',
   howTitle:'Como funciona e privacidade', howSub:'Simples por desenho.',
   how:[
@@ -298,11 +314,11 @@ en:{
   title:'Bambu — Free tools in your browser', tagline:'free tools',
   navTools:'Tools', navHow:'How it works', navFaq:'FAQ',
   heroTitle:'Free tools that run <span class="hl">in your browser</span>',
-  heroLead:'The Bambu family brings together everyday utilities: convert PDFs, edit video and photos, generate QR codes, build a résumé, calculate, code, run your business and check FIPE vehicle prices. No login, no watermark, and your files are never sent to any server.',
+  heroLead:'The Bambu family brings together everyday utilities: convert PDFs, edit video, photos and audio, work with text, generate QR codes, build a résumé, calculate, track currencies, code, run your business and check FIPE vehicle prices. No login, no watermark, and your files are never sent to any server.',
   badges:['100% free','No login','Files stay on your device','No watermark'],
-  searchPh:'Search tools… e.g. PDF, QR, salary, video',
-  toolsTitle:'The tools', toolsSub:'Nine sites, one place. Tap a card to open it.',
-  empty:'No tool matches that search. Try “PDF”, “photo”, “QR” or “salary”.',
+  searchPh:'Search tools… e.g. PDF, QR, salary, audio, dollar',
+  toolsTitle:'The tools', toolsSub:'Twelve sites, one place. Tap a card to open it.',
+  empty:'No tool matches that search. Try “PDF”, “photo”, “audio”, “dollar” or “salary”.',
   open:'Open', adLabel:'Advertisement',
   howTitle:'How it works and privacy', howSub:'Simple by design.',
   how:[
@@ -328,11 +344,11 @@ es:{
   title:'Bambu — Herramientas gratuitas en tu navegador', tagline:'herramientas gratuitas',
   navTools:'Herramientas', navHow:'Cómo funciona', navFaq:'Preguntas frecuentes',
   heroTitle:'Herramientas gratuitas que funcionan <span class="hl">en tu navegador</span>',
-  heroLead:'La familia Bambu reúne utilidades para el día a día: convertir PDF, editar video y fotos, generar códigos QR, crear tu currículum, calcular, programar, gestionar tu negocio y consultar precios FIPE. Sin registro, sin marca de agua y sin enviar tus archivos a ningún servidor.',
+  heroLead:'La familia Bambu reúne utilidades para el día a día: convertir PDF, editar video, fotos y audio, trabajar con textos, generar códigos QR, crear tu currículum, calcular, seguir monedas, programar, gestionar tu negocio y consultar precios FIPE. Sin registro, sin marca de agua y sin enviar tus archivos a ningún servidor.',
   badges:['100% gratis','Sin registro','Los archivos quedan en tu equipo','Sin marca de agua'],
-  searchPh:'Buscar herramienta… ej.: PDF, QR, salario, video',
-  toolsTitle:'Las herramientas', toolsSub:'Nueve sitios, un solo lugar. Toca una tarjeta para abrirla.',
-  empty:'Ninguna herramienta coincide con esa búsqueda. Prueba “PDF”, “foto”, “QR” o “salario”.',
+  searchPh:'Buscar herramienta… ej.: PDF, QR, salario, audio, dólar',
+  toolsTitle:'Las herramientas', toolsSub:'Doce sitios, un solo lugar. Toca una tarjeta para abrirla.',
+  empty:'Ninguna herramienta coincide con esa búsqueda. Prueba “PDF”, “foto”, “audio”, “dólar” o “salario”.',
   open:'Abrir', adLabel:'Publicidad',
   howTitle:'Cómo funciona y privacidad', howSub:'Simple por diseño.',
   how:[
@@ -358,8 +374,8 @@ es:{
 var PAGES = {
 pt:{
  privacidade:{title:'Política de Privacidade', body:
-  '<p>Esta política explica, em linguagem simples, como a família de sites Bambu (este portal e as ferramentas BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio e FipeFácil) trata informações de quem visita e usa os sites.</p>'+
-  '<h2>1. Seus arquivos ficam no seu aparelho</h2><p>As ferramentas foram construídas para processar tudo localmente, no seu navegador. Documentos, imagens, vídeos e textos que você abre em qualquer ferramenta Bambu <strong>não são enviados para servidores nossos</strong>, não são armazenados por nós e não são acessados por nós. Ao fechar a aba, o conteúdo some da memória do navegador. A exceção é o FipeFácil: a placa que você digita é enviada ao serviço de consulta para retornar os dados do veículo e o preço FIPE; nenhum arquivo é enviado.</p>'+
+  '<p>Esta política explica, em linguagem simples, como a família de sites Bambu (este portal e as ferramentas BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio, FipeFácil, BambuÁudio, BambuTexto e BambuMoeda) trata informações de quem visita e usa os sites.</p>'+
+  '<h2>1. Seus arquivos ficam no seu aparelho</h2><p>As ferramentas foram construídas para processar tudo localmente, no seu navegador. Documentos, imagens, vídeos e textos que você abre em qualquer ferramenta Bambu <strong>não são enviados para servidores nossos</strong>, não são armazenados por nós e não são acessados por nós. Ao fechar a aba, o conteúdo some da memória do navegador. A exceção é o FipeFácil: a placa que você digita é enviada ao serviço de consulta para retornar os dados do veículo e o preço FIPE; nenhum arquivo é enviado. No BambuMoeda, as cotações ao vivo são buscadas em um serviço externo de preços; os valores que você digita no conversor são calculados no seu aparelho.</p>'+
   '<h2>2. O que é coletado automaticamente</h2><p>Como a maioria dos sites, usamos serviços do Google que coletam dados de navegação de forma automática:</p><ul>'+
   '<li><strong>Google Analytics</strong>: mede quantas pessoas visitam cada site, quais páginas são mais usadas, país e tipo de aparelho, de forma agregada. Isso nos ajuda a saber o que melhorar. O Analytics usa cookies e identificadores semelhantes.</li>'+
   '<li><strong>Google AdSense</strong>: exibe os anúncios que mantêm as ferramentas gratuitas. O Google e seus parceiros podem usar cookies e identificadores de publicidade para mostrar anúncios com base nas suas visitas a este e a outros sites (anúncios personalizados) e para medir o desempenho dos anúncios.</li></ul>'+
@@ -385,13 +401,13 @@ pt:{
  sobre:{title:'Sobre o Bambu', body:
   '<p>O Bambu é uma família de ferramentas gratuitas que rodam direto no navegador, criada para resolver tarefas do dia a dia sem cadastro, sem instalação e sem enviar arquivos para servidores.</p>'+
   '<p>A ideia nasceu de uma frustração comum: sites de conversão e utilidades que cobram caro, colocam marca d\u2019água, limitam o uso ou pedem o upload de documentos pessoais. No Bambu, o processamento acontece no seu próprio aparelho, o resultado é seu e o uso é ilimitado.</p>'+
-  '<p>Hoje a família tem nove sites: BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio e FipeFácil, todos em português, inglês e espanhol. Os anúncios discretos do Google AdSense cobrem os custos e mantêm tudo gratuito.</p>'+
+  '<p>Hoje a família tem doze sites: BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio, FipeFácil, BambuÁudio, BambuTexto e BambuMoeda, todos em português, inglês e espanhol. Os anúncios discretos do Google AdSense cobrem os custos e mantêm tudo gratuito.</p>'+
   '<p>Sugestões de novas ferramentas e relatos de problemas são bem-vindos pelo perfil do projeto no GitHub: <a href="https://github.com/mariobignami" target="_blank" rel="noopener">github.com/mariobignami</a>.</p>'}
 },
 en:{
  privacidade:{title:'Privacy Policy', body:
-  '<p>This policy explains, in plain language, how the Bambu family of sites (this portal and the BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio and FipeFácil tools) handles information from visitors and users.</p>'+
-  '<h2>1. Your files stay on your device</h2><p>The tools are built to process everything locally, in your browser. Documents, images, videos and text you open in any Bambu tool <strong>are not sent to our servers</strong>, are not stored by us and are not accessed by us. When you close the tab, the content disappears from the browser\u2019s memory. The exception is FipeFácil: the license plate you type is sent to the lookup service to return the vehicle data and FIPE price; no file is uploaded.</p>'+
+  '<p>This policy explains, in plain language, how the Bambu family of sites (this portal and the BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio, FipeFácil, BambuÁudio, BambuTexto and BambuMoeda tools) handles information from visitors and users.</p>'+
+  '<h2>1. Your files stay on your device</h2><p>The tools are built to process everything locally, in your browser. Documents, images, videos and text you open in any Bambu tool <strong>are not sent to our servers</strong>, are not stored by us and are not accessed by us. When you close the tab, the content disappears from the browser\u2019s memory. The exception is FipeFácil: the license plate you type is sent to the lookup service to return the vehicle data and FIPE price; no file is uploaded. On BambuMoeda, live prices are fetched from an external pricing service; the amounts you type into the converter are calculated on your device.</p>'+
   '<h2>2. What is collected automatically</h2><p>Like most websites, we use Google services that collect browsing data automatically:</p><ul>'+
   '<li><strong>Google Analytics</strong>: measures how many people visit each site, which pages are most used, country and device type, in aggregate form. This helps us know what to improve. Analytics uses cookies and similar identifiers.</li>'+
   '<li><strong>Google AdSense</strong>: shows the ads that keep the tools free. Google and its partners may use cookies and advertising identifiers to serve ads based on your visits to this and other sites (personalized ads) and to measure ad performance.</li></ul>'+
@@ -417,13 +433,13 @@ en:{
  sobre:{title:'About Bambu', body:
   '<p>Bambu is a family of free tools that run right in your browser, created to handle everyday tasks with no sign-up, no installation and no uploading files to servers.</p>'+
   '<p>The idea came from a common frustration: converter and utility sites that charge a lot, add watermarks, limit usage or ask you to upload personal documents. With Bambu, processing happens on your own device, the result is yours and usage is unlimited.</p>'+
-  '<p>Today the family has nine sites: BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio and FipeFácil, all in Portuguese, English and Spanish. Discreet Google AdSense ads cover the costs and keep everything free.</p>'+
+  '<p>Today the family has twelve sites: BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio, FipeFácil, BambuÁudio, BambuTexto and BambuMoeda, all in Portuguese, English and Spanish. Discreet Google AdSense ads cover the costs and keep everything free.</p>'+
   '<p>Suggestions for new tools and bug reports are welcome via the project\u2019s GitHub profile: <a href="https://github.com/mariobignami" target="_blank" rel="noopener">github.com/mariobignami</a>.</p>'}
 },
 es:{
  privacidade:{title:'Política de Privacidad', body:
-  '<p>Esta política explica, en lenguaje simple, cómo la familia de sitios Bambu (este portal y las herramientas BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio y FipeFácil) trata la información de quienes visitan y usan los sitios.</p>'+
-  '<h2>1. Tus archivos quedan en tu equipo</h2><p>Las herramientas están hechas para procesar todo localmente, en tu navegador. Los documentos, imágenes, videos y textos que abres en cualquier herramienta Bambu <strong>no se envían a nuestros servidores</strong>, no los almacenamos y no accedemos a ellos. Al cerrar la pestaña, el contenido desaparece de la memoria del navegador. La excepción es FipeFácil: la matrícula que escribes se envía al servicio de consulta para devolver los datos del vehículo y el precio FIPE; no se sube ningún archivo.</p>'+
+  '<p>Esta política explica, en lenguaje simple, cómo la familia de sitios Bambu (este portal y las herramientas BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio, FipeFácil, BambuÁudio, BambuTexto y BambuMoeda) trata la información de quienes visitan y usan los sitios.</p>'+
+  '<h2>1. Tus archivos quedan en tu equipo</h2><p>Las herramientas están hechas para procesar todo localmente, en tu navegador. Los documentos, imágenes, videos y textos que abres en cualquier herramienta Bambu <strong>no se envían a nuestros servidores</strong>, no los almacenamos y no accedemos a ellos. Al cerrar la pestaña, el contenido desaparece de la memoria del navegador. La excepción es FipeFácil: la matrícula que escribes se envía al servicio de consulta para devolver los datos del vehículo y el precio FIPE; no se sube ningún archivo. En BambuMoeda, los precios en vivo se obtienen de un servicio externo de cotizaciones; los valores que escribes en el conversor se calculan en tu equipo.</p>'+
   '<h2>2. Qué se recopila automáticamente</h2><p>Como la mayoría de los sitios, usamos servicios de Google que recopilan datos de navegación de forma automática:</p><ul>'+
   '<li><strong>Google Analytics</strong>: mide cuántas personas visitan cada sitio, qué páginas se usan más, el país y el tipo de equipo, de forma agregada. Esto nos ayuda a saber qué mejorar. Analytics usa cookies e identificadores similares.</li>'+
   '<li><strong>Google AdSense</strong>: muestra los anuncios que mantienen las herramientas gratuitas. Google y sus socios pueden usar cookies e identificadores publicitarios para mostrar anuncios según tus visitas a este y otros sitios (anuncios personalizados) y medir su rendimiento.</li></ul>'+
@@ -449,7 +465,7 @@ es:{
  sobre:{title:'Acerca de Bambu', body:
   '<p>Bambu es una familia de herramientas gratuitas que funcionan directamente en el navegador, creada para resolver tareas del día a día sin registro, sin instalación y sin subir archivos a servidores.</p>'+
   '<p>La idea nació de una frustración común: sitios de conversión y utilidades que cobran caro, ponen marca de agua, limitan el uso o piden subir documentos personales. En Bambu, el procesamiento ocurre en tu propio equipo, el resultado es tuyo y el uso es ilimitado.</p>'+
-  '<p>Hoy la familia tiene nueve sitios: BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio y FipeFácil, todos en portugués, inglés y español. Los anuncios discretos de Google AdSense cubren los costos y mantienen todo gratuito.</p>'+
+  '<p>Hoy la familia tiene doce sitios: BambuPDF, BambuVídeo, BambuFoto, BambuQR, BambuCurrículo, BambuCalc, BambuDev, BambuNegócio, FipeFácil, BambuÁudio, BambuTexto y BambuMoeda, todos en portugués, inglés y español. Los anuncios discretos de Google AdSense cubren los costos y mantienen todo gratuito.</p>'+
   '<p>Las sugerencias de nuevas herramientas y los reportes de problemas son bienvenidos por el perfil del proyecto en GitHub: <a href="https://github.com/mariobignami" target="_blank" rel="noopener">github.com/mariobignami</a>.</p>'}
 }};
 

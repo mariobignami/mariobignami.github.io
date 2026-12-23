@@ -26,6 +26,10 @@
 - [BambuReceita](https://portalbambu.com.br/receita/): Medidas de cozinha, escalador de receita, lista de compras e timers.
 - [FipeFácil](https://portalbambu.com.br/fipe/): FipeFácil: Tabela FIPE pela placa grátis, consulte o valor do carro, moto ou caminhão pela placa ou por marca e modelo, com histórico de preços.
 
+- [BambuData](https://portalbambu.com.br/data/): feriados nacionais, melhores dias de férias, melhor dia para sair do trabalho, dias úteis, idade exata e contagens de datas, grátis e sem cadastro.
+- Calculadoras sazonais: saque-aniversário do FGTS e abono salarial PIS/PASEP no BambuCalc, média ponderada do SISU no BambuEstudo.
+- Institucional: https://portalbambu.com.br/sobre/ , https://portalbambu.com.br/privacidade/ , https://portalbambu.com.br/termos/
+
 ## Contato e índice
 
 - Portal: https://portalbambu.com.br/

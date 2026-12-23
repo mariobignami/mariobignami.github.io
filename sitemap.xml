@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://portalbambu.com.br/calc/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -57,11 +57,6 @@
   </url>
   <url>
     <loc>https://portalbambu.com.br/moeda/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://portalbambu.com.br/fipe/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -92,6 +87,11 @@
   </url>
   <url>
     <loc>https://portalbambu.com.br/receita/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/fipe/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -186,7 +186,152 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://portalbambu.com.br/video/comprimir-video/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/video/converter-video/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/video/cortar-video/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/video/extrair-audio-de-video/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/video/remover-audio-de-video/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/video/fazer-gif-de-video/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/video/extrair-frames-de-video/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/video/redimensionar-video/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/video/girar-video/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/video/juntar-videos/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/video/informacoes-do-video/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/audio/converter-audio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/audio/cortar-audio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/audio/juntar-audios/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/audio/alterar-velocidade-do-audio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/audio/aumentar-volume-do-audio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/audio/remover-silencio-do-audio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/audio/gravar-audio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/audio/extrair-audio-de-video/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/audio/informacoes-do-audio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://portalbambu.com.br/foto/remover-fundo-de-foto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/foto/comprimir-imagem/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/foto/redimensionar-imagem/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/foto/recortar-imagem/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/foto/converter-imagem/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/foto/foto-3x4/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/foto/marca-dagua-em-foto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/foto/ajustar-foto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/foto/girar-imagem/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/gerar-qr-code/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -196,12 +341,312 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://portalbambu.com.br/qr/qr-code-wifi/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/qr-code-whatsapp/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/qr-code-cartao-de-visita/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/qr-code-email/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/qr-code-telefone/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/qr-code-localizacao/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/qr-code-evento/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/qr-code-redes-sociais/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/ler-qr-code/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/qr-code-em-lote/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/plaquinha-pix/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/qr/decodificar-pix/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://portalbambu.com.br/curriculo/criar-curriculo-online/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://portalbambu.com.br/curriculo/importar-curriculo/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/curriculo/analisar-curriculo-ats/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/curriculo/curriculo-para-vaga/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/curriculo/carta-de-apresentacao/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://portalbambu.com.br/calc/salario-liquido/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/calculadora-de-rescisao/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/calculadora-de-ferias/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/decimo-terceiro/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/horas-extras/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/seguro-desemprego/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/calculadora-de-plr/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/clt-ou-pj/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/juros-compostos/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/financiamento-price-sac/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/etanol-ou-gasolina/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/calculadora-de-desconto/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/calc/porcentagem/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/formatador-json/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/json-para-yaml/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/decodificar-jwt/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/testar-regex/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/contador-de-caracteres/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/calculadora-de-sub-rede/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/explicador-cron/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/conversor-timestamp/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/base64/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/url-encode/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/gerador-de-hash/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/converter-bases-numericas/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/gerador-de-uuid/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/gerador-de-senha/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/conversor-de-cores/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/calculadora-chmod/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/codigos-http/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/comparar-textos-diff/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/converter-caixa-de-texto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/json-para-csv/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/dev/gerador-de-token/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/negocio/gerador-de-orcamento/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/negocio/gerador-de-recibo/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/negocio/ordem-de-servico/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/negocio/etiqueta-de-envio/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/negocio/cardapio-digital/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/negocio/calculadora-de-preco/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/negocio/fechamento-de-caixa/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/negocio/controle-de-fiado/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/negocio/link-whatsapp/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/negocio/plaquinha-pix/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/negocio/ponto-de-equilibrio/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -211,7 +656,77 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://portalbambu.com.br/texto/limites-de-redes-sociais/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/texto/converter-caixa-de-texto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/texto/limpar-texto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/texto/organizar-linhas-de-texto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/texto/comparar-textos/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/texto/substituir-texto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/texto/geradores-de-texto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://portalbambu.com.br/moeda/conversor-de-moedas/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/moeda/cotacao-do-dolar/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/moeda/cotacao-do-euro/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/moeda/preco-do-bitcoin/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/moeda/preco-da-solana/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/moeda/historico-de-cotacao/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/moeda/compra-internacional-cartao/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/moeda/meta-de-preco/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -221,7 +736,77 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://portalbambu.com.br/festa/calculadora-de-festa/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/festa/convite-digital/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/festa/contagem-regressiva/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/festa/lista-de-presentes/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/festa/amigo-secreto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/festa/checklist-de-festa/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://portalbambu.com.br/saude/calculadora-imc/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/saude/calorias-por-dia/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/saude/quanta-agua-beber/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/saude/calculadora-do-sono/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/saude/frequencia-cardiaca/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/saude/peso-ideal/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/saude/calculadora-de-gravidez/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/saude/converter-exames/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/meme/gerador-de-memes/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -231,58 +816,203 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://portalbambu.com.br/meme/status-whatsapp/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/meme/molduras-e-baloes/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/meme/criador-de-avatar/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/estudo/pomodoro-online/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/estudo/flashcards/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/estudo/tabuada/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/estudo/simulado-enem/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/estudo/conversor-de-unidades/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/estudo/cronometro-de-prova/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/estudo/plano-de-estudos/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/estudo/media-escolar/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/casa/calculadora-de-tinta/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/casa/calculadora-de-piso/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/casa/calculadora-de-concreto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/casa/calculadora-de-tijolos/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/casa/custo-de-energia/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/casa/checklist-de-mudanca/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/casa/calculadora-de-reboco/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/casa/calculadora-de-telhas/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/receita/conversor-de-medidas-culinarias/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/receita/ajustar-porcoes-de-receita/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/receita/lista-de-compras/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/receita/timer-de-cozinha/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/receita/temperatura-do-forno/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/receita/substituicoes-de-ingredientes/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/receita/custo-de-receita/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/receita/conversor-peso-volume/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://portalbambu.com.br/fipe/tabela-fipe-pela-placa/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/fipe/consultar-tabela-fipe/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://portalbambu.com.br/fipe/calcular-ipva/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://portalbambu.com.br/negocio/orcamento-sem-prejuizo/</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://portalbambu.com.br/negocio/confeitaria-sem-prejuizo/</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://portalbambu.com.br/negocio/kit-churrasqueiro-profissional/</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://portalbambu.com.br/negocio/marmitas-sem-prejuizo/</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://portalbambu.com.br/negocio/kit-buffet-festa-infantil/</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://portalbambu.com.br/negocio/kit-eletricista-profissional/</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://portalbambu.com.br/negocio/reforma-sem-prejuizo/</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://portalbambu.com.br/negocio/salao-barbearia-sem-prejuizo/</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://portalbambu.com.br/negocio/mei-organizado/</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://portalbambu.com.br/negocio/kits/</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
   </url>
 </urlset>

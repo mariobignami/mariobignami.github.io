@@ -27,6 +27,9 @@
 - [FipeFácil](https://portalbambu.com.br/fipe/): FipeFácil: Tabela FIPE pela placa grátis, consulte o valor do carro, moto ou caminhão pela placa ou por marca e modelo, com histórico de preços.
 
 - [BambuData](https://portalbambu.com.br/data/): feriados nacionais, melhores dias de férias, melhor dia para sair do trabalho, dias úteis, idade exata e contagens de datas, grátis e sem cadastro.
+- [Editor de PDF online](https://portalbambu.com.br/pdf/editor-de-pdf-online/): adicionar texto, assinar desenhando ou digitando, colar imagem, destacar, riscar e girar páginas de PDF no navegador, sem enviar o arquivo.
+- [OCR imagem e PDF para texto](https://portalbambu.com.br/pdf/ocr-imagem-pdf-para-texto/): foto, print e PDF escaneado viram texto editável em português, no navegador e sem upload.
+- [Financiamento de imóvel SAC x Price](https://portalbambu.com.br/calc/financiamento-de-imovel/): simulador com entrada, FGTS, seguros, TR e amortização extra, tabela mês a mês e CSV.
 - Calculadoras sazonais: saque-aniversário do FGTS e abono salarial PIS/PASEP no BambuCalc, média ponderada do SISU no BambuEstudo.
 - Institucional: https://portalbambu.com.br/sobre/ , https://portalbambu.com.br/privacidade/ , https://portalbambu.com.br/termos/
 
